@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Structures Visualizer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Data Structures Visualizer</h1>
+        <p class="subtitle">Interactive learning tool for fundamental data structures</p>
+    </header>
+
+    <nav class="nav">
+        <button class="nav-btn active" data-structure="array">Array</button>
+        <button class="nav-btn" data-structure="stack">Stack</button>
+        <button class="nav-btn" data-structure="linked-list">Linked List</button>
+    </nav>
+
+    <main class="main">
+        <!-- Array Visualizer -->
+        <section id="array" class="visualizer active">
+            <div class="controls">
+                <div class="control-group">
+                    <input type="number" id="array-value" placeholder="Value" class="input">
+                    <input type="number" id="array-index" placeholder="Index" class="input">
+                </div>
+                <div class="control-group">
+                    <button class="btn btn-primary" data-action="array-insert">Insert</button>
+                    <button class="btn btn-secondary" data-action="array-delete">Delete</button>
+                    <button class="btn btn-secondary" data-action="array-access">Access</button>
+                    <button class="btn btn-tertiary" data-action="array-clear">Clear</button>
+                </div>
+            </div>
+            <div class="visualization" id="array-viz"></div>
+            <div class="info" id="array-info"></div>
+        </section>
+
+        <!-- Stack Visualizer -->
+        <section id="stack" class="visualizer">
+            <div class="controls">
+                <div class="control-group">
+                    <input type="number" id="stack-value" placeholder="Value" class="input">
+                </div>
+                <div class="control-group">
+                    <button class="btn btn-primary" data-action="stack-push">Push</button>
+                    <button class="btn btn-secondary" data-action="stack-pop">Pop</button>
+                    <button class="btn btn-secondary" data-action="stack-peek">Peek</button>
+                    <button class="btn btn-tertiary" data-action="stack-clear">Clear</button>
+                </div>
+            </div>
+            <div class="visualization" id="stack-viz"></div>
+            <div class="info" id="stack-info"></div>
+        </section>
+
+        <!-- Linked List Visualizer -->
+        <section id="linked-list" class="visualizer">
+            <div class="controls">
+                <div class="control-group">
+                    <input type="number" id="list-value" placeholder="Value" class="input">
+                    <input type="number" id="list-position" placeholder="Position" class="input">
+                </div>
+                <div class="control-group">
+                    <button class="btn btn-primary" data-action="list-insert">Insert</button>
+                    <button class="btn btn-secondary" data-action="list-delete">Delete</button>
+                    <button class="btn btn-secondary" data-action="list-traverse">Traverse</button>
+                    <button class="btn btn-tertiary" data-action="list-clear">Clear</button>
+                </div>
+            </div>
+            <div class="visualization" id="list-viz"></div>
+            <div class="info" id="list-info"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
